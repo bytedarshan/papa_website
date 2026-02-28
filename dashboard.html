@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | TravelAgent Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="page-dashboard">
+    <div class="sidebar">
+        <h2>Agent Panel</h2>
+        <ul class="nav-menu">
+            <li class="active" onclick="switchTab(event, 'hotels')">Hotels</li>
+            <li onclick="switchTab(event, 'taxis')">Taxis & Cabs</li>
+            <li onclick="switchTab(event, 'vendors')">Local Vendors</li>
+            <li onclick="switchTab(event, 'packages')">Create Package</li>
+        </ul>
+        <a href="index.html" class="logout">Logout</a>
+    </div>
+
+    <div class="main-content">
+        <header>
+            <h1>Vendor Directory</h1>
+            <input type="text" placeholder="Search cities, names..." class="search-bar">
+        </header>
+
+        <div class="grid-container" id="content-grid">
+            </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

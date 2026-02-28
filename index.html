@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelAgent Pro | Elevate Your Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-landing">
+    <nav class="navbar">
+        <div class="logo">TravelAgent Pro</div>
+        <div class="nav-links">
+            <a href="#subscriptions">Pricing</a>
+            <a href="login.html" class="btn-primary">Login / Sign Up</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Empower Your Travel Agency</h1>
+            <p>Access exclusive vendor contacts, luxury hotels, and premium transport at B2B prices. Build unforgettable packages in minutes.</p>
+            <a href="#subscriptions" class="btn-large">Explore Plans</a>
+        </div>
+    </header>
+
+    <section id="subscriptions" class="pricing-section">
+        <h2>Choose Your Plan</h2>
+        <div class="pricing-cards">
+            <div class="card">
+                <h3>Basic Agent</h3>
+                <p class="price">$49<span>/mo</span></p>
+                <ul>
+                    <li>Access to 500+ Hotel Contacts</li>
+                    <li>Standard Transport Vendors</li>
+                    <li>Basic Package Builder</li>
+                </ul>
+                <button class="btn-primary" onclick="selectPlan('Basic')">Subscribe</button>
+            </div>
+            <div class="card pro">
+                <div class="badge">Most Popular</div>
+                <h3>Pro Agency</h3>
+                <p class="price">$99<span>/mo</span></p>
+                <ul>
+                    <li>Unlimited Hotel Contacts</li>
+                    <li>Premium Taxi & Flight Vendors</li>
+                    <li>Advanced Package Builder</li>
+                    <li>Direct Vendor Chat</li>
+                </ul>
+                <button class="btn-primary" onclick="selectPlan('Pro')">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Login | TravelAgent Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="page-login">
+    <div class="auth-container">
+        <div class="auth-box" id="auth-box">
+            <h2 id="form-title">Agent Login</h2>
+            <form id="auth-form" onsubmit="handleAuth(event)">
+                <div class="input-group" id="name-group" style="display: none;">
+                    <input type="text" id="name" placeholder="Agency Name">
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-submit">Continue</button>
+            </form>
+            <p class="toggle-text">
+                <span id="toggle-msg">Don't have an account?</span> 
+                <a href="#" onclick="toggleForm(event)" id="toggle-link">Sign Up</a>
+            </p>
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
