@@ -8,6 +8,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body class="page-dashboard">
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="fancy-loader">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="dot"></div>
+            </div>
+            <p class="loading-text">TravelAgent Pro</p>
+        </div>
+    </div>
+
     <div class="sidebar">
         <h2>Agent Panel</h2>
         <ul class="nav-menu">
@@ -20,13 +32,42 @@
     </div>
 
     <div class="main-content">
-        <header>
-            <h1>Vendor Directory</h1>
-            <input type="text" placeholder="Search cities, names..." class="search-bar">
-        </header>
+        <div class="dashboard-inner">
+            <header>
+                <h1>Vendor Directory</h1>
+                <input type="text" placeholder="Search cities, names..." class="search-bar">
+            </header>
 
-        <div class="grid-container" id="content-grid">
+            <div class="grid-container reveal-up" id="content-grid">
+                </div>
+        </div>
+
+        <footer class="site-footer" style="margin-top: 50px; border-radius: 15px;">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h4>TravelAgent Pro</h4>
+                    <p>Empowering travel agencies with world-class B2B pricing, exclusive vendor networks, and seamless package building.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#destinations">Destinations</a></li>
+                        <li><a href="index.html#subscriptions">Pricing & Plans</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>📍 Tech Park, Bengaluru, Karnataka, India</p>
+                    <p>📧 support@travelagentpro.com</p>
+                    <p>📞 +91 98765 43210</p>
+                </div>
             </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelAgent Pro. All Rights Reserved.</p>
+            </div>
+        </footer>
     </div>
 
     <script src="main.js"></script>

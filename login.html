@@ -5,31 +5,85 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Agent Login | TravelAgent Pro</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body class="page-login">
-    <div class="auth-container">
-        <div class="auth-box" id="auth-box">
-            <h2 id="form-title">Agent Login</h2>
-            <form id="auth-form" onsubmit="handleAuth(event)">
-                <div class="input-group" id="name-group" style="display: none;">
-                    <input type="text" id="name" placeholder="Agency Name">
-                </div>
-                <div class="input-group">
-                    <input type="email" id="email" placeholder="Email Address" required>
-                </div>
-                <div class="input-group">
-                    <input type="password" id="password" placeholder="Password" required>
-                </div>
-                <button type="submit" class="btn-submit">Continue</button>
-            </form>
-            <p class="toggle-text">
-                <span id="toggle-msg">Don't have an account?</span> 
-                <a href="#" onclick="toggleForm(event)" id="toggle-link">Sign Up</a>
-            </p>
-            <a href="index.html" class="back-link">← Back to Home</a>
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="fancy-loader">
+                <div class="ring" style="border-color: rgba(255,255,255,0.2);"></div>
+                <div class="ring" style="border-color: rgba(255,255,255,0.2);"></div>
+                <div class="ring" style="border-color: rgba(255,255,255,0.2);"></div>
+                <div class="dot" style="background: #fff; box-shadow: 0 0 15px rgba(255,255,255,0.6);"></div>
+            </div>
+            <p class="loading-text" style="color: white;">TravelAgent Pro</p>
         </div>
     </div>
+
+    <div class="login-bg"></div>
+    <div class="login-overlay"></div>
+    <div class="ambient-shape shape-1"></div>
+    <div class="ambient-shape shape-2"></div>
+
+    <div class="login-wrapper">
+        <div class="auth-container">
+            <div class="auth-box glass-effect" id="auth-box">
+                <div class="auth-header">
+                    <h2 id="form-title">Agent Login</h2>
+                    <p>Access your global B2B portal</p>
+                </div>
+                
+                <div id="auth-message" class="auth-message" style="display: none;"></div>
+                
+                <form id="auth-form" onsubmit="handleAuth(event)">
+                    <div class="input-group glass-input" id="name-group" style="display: none;">
+                        <input type="text" id="name" placeholder="Agency Name">
+                    </div>
+                    <div class="input-group glass-input">
+                        <input type="email" id="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group glass-input">
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-submit glass-btn">Continue to Portal</button>
+                </form>
+                
+                <p class="toggle-text">
+                    <span id="toggle-msg">Don't have an account?</span> 
+                    <a href="#" onclick="toggleForm(event)" id="toggle-link">Sign Up</a>
+                </p>
+                <a href="index.html" class="back-link">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>TravelAgent Pro</h4>
+                <p>Empowering travel agencies with world-class B2B pricing, exclusive vendor networks, and seamless package building.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#subscriptions">Pricing & Plans</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📍 Tech Park, Bengaluru, Karnataka, India</p>
+                <p>📧 support@travelagentpro.com</p>
+                <p>📞 +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelAgent Pro. All Rights Reserved.</p>
+        </div>
+    </footer>
+
     <script src="main.js"></script>
 </body>
 </html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Search | TravelAgent Pro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-flights">
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="fancy-loader">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="dot"></div>
+            </div>
+            <p class="loading-text">Finding Best Routes...</p>
+        </div>
+    </div>
+
+    <nav class="navbar solid-nav">
+        <div class="logo"><a href="index.html" style="color: inherit;">TravelAgent Pro</a></div>
+        <div class="nav-links">
+            <a href="index.html#subscriptions">Pricing</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+    </nav>
+
+    <div class="modify-search-bar">
+        <div class="booking-form reveal-up">
+            <div class="input-group">
+                <label>Trip Type</label>
+                <select id="mod-trip-type">
+                    <option>One Way</option>
+                    <option>Round Trip</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>From</label>
+                <input type="text" id="mod-from" placeholder="BLR">
+            </div>
+            <div class="input-group">
+                <label>To</label>
+                <input type="text" id="mod-to" placeholder="DEL">
+            </div>
+            <div class="input-group">
+                <label>Depart</label>
+                <input type="date" id="mod-date">
+            </div>
+            <button class="btn-search" onclick="fetchFlights()">Update Search</button>
+        </div>
+    </div>
+
+    <div class="flights-layout">
+        <aside class="filters-sidebar reveal-up delay-1">
+            <h3>Filters</h3>
+            <div class="filter-group">
+                <h4>Max Price: <span id="price-display">₹10,000</span></h4>
+                <input type="range" id="price-filter" min="3000" max="10000" step="500" value="10000" oninput="updatePriceLabel(); applyFilters();">
+            </div>
+            <div class="filter-group">
+                <h4>Airlines</h4>
+                <label><input type="checkbox" class="airline-filter" value="IndiGo" checked onchange="applyFilters()"> IndiGo</label>
+                <label><input type="checkbox" class="airline-filter" value="Air India" checked onchange="applyFilters()"> Air India</label>
+                <label><input type="checkbox" class="airline-filter" value="Vistara" checked onchange="applyFilters()"> Vistara</label>
+                <label><input type="checkbox" class="airline-filter" value="Akasa Air" checked onchange="applyFilters()"> Akasa Air</label>
+            </div>
+            <div class="filter-group">
+                <h4>Departure Time</h4>
+                <label><input type="radio" name="time-filter" value="all" checked onchange="applyFilters()"> Any Time</label>
+                <label><input type="radio" name="time-filter" value="morning" onchange="applyFilters()"> Morning (Before 12PM)</label>
+                <label><input type="radio" name="time-filter" value="evening" onchange="applyFilters()"> Evening (After 12PM)</label>
+            </div>
+        </aside>
+
+        <main class="results-area reveal-up delay-2">
+            <div class="results-header">
+                <h2 id="route-title">Searching flights...</h2>
+                <p id="results-count">Showing 0 flights</p>
+            </div>
+            <div id="flight-results-list" class="flight-cards-container">
+                </div>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>TravelAgent Pro</h4>
+                <p>Empowering travel agencies with world-class B2B pricing, exclusive vendor networks, and seamless package building.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#destinations">Destinations</a></li>
+                    <li><a href="index.html#subscriptions">Pricing & Plans</a></li>
+                    <li><a href="login.html">Partner Login</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📍 Tech Park, Bengaluru, Karnataka, India</p>
+                <p>📧 support@travelagentpro.com</p>
+                <p>📞 +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TravelAgent Pro. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
